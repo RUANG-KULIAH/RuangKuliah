@@ -4,14 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RuangKuliah membantu mahasiswa Indonesia melalui panduan akademik, tips kuliah, informasi beasiswa, dan tools mahasiswa.">
   <title>RuangKuliah - Teman Belajar Mahasiswa</title>
+
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       font-family: Arial, sans-serif;
       background: #f5f7fb;
       color: #17233c;
     }
+
     header {
       background: white;
       padding: 20px 7%;
@@ -19,21 +23,43 @@
       justify-content: space-between;
       align-items: center;
       box-shadow: 0 2px 12px #0000000a;
+      flex-wrap: wrap;
+      gap: 15px;
     }
-    .logo { font-size: 24px; font-weight: bold; color: #2457d6; }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #2457d6;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
     nav a {
       text-decoration: none;
       color: #34415a;
-      margin-left: 20px;
       font-size: 14px;
     }
+
+    nav a:hover { color: #2457d6; }
+
     .hero {
       padding: 85px 8%;
       background: linear-gradient(120deg,#132d60,#2865d9);
       color: white;
       text-align: center;
     }
-    .hero h1 { font-size: 38px; margin-bottom: 18px; }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 18px;
+    }
+
     .hero p {
       font-size: 17px;
       line-height: 1.7;
@@ -41,6 +67,7 @@
       margin: auto;
       color: #e0eaff;
     }
+
     .btn {
       display: inline-block;
       margin-top: 28px;
@@ -51,43 +78,98 @@
       border-radius: 8px;
       font-weight: bold;
     }
-    .content { padding: 55px 7%; text-align: center; }
-    .content h2 { font-size: 28px; margin-bottom: 12px; }
-    .content > p { color: #64748b; margin-bottom: 30px; }
+
+    .content {
+      padding: 55px 7%;
+      text-align: center;
+      max-width: 1250px;
+      margin: auto;
+    }
+
+    .content h2 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .content > p {
+      color: #64748b;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
       gap: 20px;
     }
+
     .card {
       background: white;
       padding: 28px;
       border-radius: 14px;
       text-align: left;
       box-shadow: 0 5px 20px #17233c0a;
+      border: 1px solid #edf1f7;
+      transition: 0.2s;
     }
-    .card h3 { margin-bottom: 12px; color: #2457d6; }
-    .card p { color: #64748b; line-height: 1.6; }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 9px 25px #17233c12;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      color: #2457d6;
+    }
+
+    .card p {
+      color: #64748b;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 18px;
+      color: #2457d6;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .card a:hover { text-decoration: underline; }
+
     footer {
       text-align: center;
       background: #13233f;
       color: white;
       padding: 25px;
       font-size: 13px;
+      line-height: 1.8;
     }
+
     @media(max-width:600px) {
+      header { padding: 18px 6%; }
       .hero { padding: 65px 7%; }
       .hero h1 { font-size: 30px; }
-      nav a { margin-left: 8px; font-size: 12px; }
+      .content { padding: 45px 6%; }
+      .content h2 { font-size: 24px; }
+      nav { gap: 12px; }
+      nav a { font-size: 12px; }
     }
   </style>
 </head>
+
 <body>
+
   <header>
-    <div class="logo">RuangKuliah.</div>
+    <a href="index.html" class="logo">RuangKuliah.</a>
+
     <nav>
       <a href="#beranda">Beranda</a>
       <a href="#fitur">Fitur</a>
+      <a href="panduan-akademik.html">Panduan Akademik</a>
     </nav>
   </header>
 
@@ -103,24 +185,52 @@
   <section class="content" id="fitur">
     <h2>Apa yang Kamu Butuhkan?</h2>
     <p>Satu ruang untuk mendukung perjalanan kuliahmu.</p>
+
     <div class="cards">
+
       <div class="card">
-        <h3>Materi Kuliah</h3>
-        <p>Temukan sumber belajar untuk membantu kegiatan akademik.</p>
+        <h3>Panduan Akademik</h3>
+        <p>
+          Pelajari cara membuat makalah, skripsi,
+          proposal penelitian, jurnal, dan tugas kuliah.
+        </p>
+        <a href="panduan-akademik.html">Pelajari Selengkapnya →</a>
       </div>
+
       <div class="card">
         <h3>Tips Mahasiswa</h3>
-        <p>Pelajari tips mengatur waktu, belajar, dan produktivitas.</p>
+        <p>
+          Temukan tips mengatur waktu, menghadapi
+          perkuliahan, belajar, dan meningkatkan produktivitas.
+        </p>
+        <a href="#fitur">Segera Hadir</a>
       </div>
+
       <div class="card">
         <h3>Informasi Beasiswa</h3>
-        <p>Temukan informasi peluang beasiswa dan pengembangan diri.</p>
+        <p>
+          Temukan informasi peluang beasiswa,
+          persyaratan, dan pengembangan diri.
+        </p>
+        <a href="#fitur">Segera Hadir</a>
       </div>
+
+      <div class="card">
+        <h3>Tools Mahasiswa</h3>
+        <p>
+          Gunakan alat bantu kuliah seperti kalkulator IPK,
+          penghitung nilai, dan alat produktivitas.
+        </p>
+        <a href="#fitur">Segera Hadir</a>
+      </div>
+
     </div>
   </section>
 
   <footer>
-    © 2026 RuangKuliah. Semua Hak Dilindungi.
+    © 2026 RuangKuliah. Semua Hak Dilindungi.<br>
+    Teman Belajar Mahasiswa Indonesia.
   </footer>
+
 </body>
 </html>
